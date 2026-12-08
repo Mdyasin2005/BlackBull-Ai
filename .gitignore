@@ -20,3 +20,6 @@ backend/credentials.json
 backend/data/gmail_token.json
 backend/data/blackbull.db
 .vscode/
+
+node_modules/
+
