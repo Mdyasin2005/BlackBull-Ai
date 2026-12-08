@@ -1,1 +1,2 @@
-# BlackBull-Ai
+# BLACK-BULL
+Personal AI Agent powered by Gemini
