@@ -4,8 +4,8 @@
 
 **A full-stack, context-aware AI chat assistant with customizable personal memory, JWT authentication, and persistent conversation history.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](<your-vercel-url>)
-[![Backend API](https://img.shields.io/badge/Backend_API-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](<your-render-url>/docs)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://black-bull-ai001.vercel.app/)
+[![Backend API](https://img.shields.io/badge/Backend_API-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://blackbull-ai.onrender.com/docs)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![Python](https://img.shields.io/badge/Python_3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -17,8 +17,8 @@
 
 ## Live Links & Resources
 
-- **Web Application (Frontend):** `<your-vercel-url>`
-- **Interactive API Docs (Swagger UI):** `<your-render-url>/docs`
+- **Web Application (Frontend):** `https://black-bull-ai001.vercel.app/`
+- **Interactive API Docs (Swagger UI):** `https://blackbull-ai.onrender.com/docs`
 - **Source Code:** [github.com/Mdyasin2005/BlackBull-Ai](https://github.com/Mdyasin2005/BlackBull-Ai)
 
 > **Cold-Start Notice:** The backend API is hosted on Render's free tier, which spins down after 15 minutes of inactivity. The first login or chat request after an idle period may take **30–50 seconds** while the container wakes up; subsequent requests respond in real time.
